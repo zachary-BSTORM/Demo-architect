@@ -2,7 +2,7 @@
 
 - Récupérer une valeur en string : Console.Readline()
 
-- convertir et afficher le type des variables : 
+- convertir la valeur string et afficher le type et la valeur des variables ( GetType()): 
 
 	- valueDouble
 	
