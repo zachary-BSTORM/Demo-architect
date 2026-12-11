@@ -1,0 +1,117 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Demo_architect.demonstration
+{
+    internal class _4Operateurs
+    {
+        public static void Demo()
+        {
+
+            int a = 5;
+            int b = 5;
+
+
+            // addition 
+            int resultAddition = a + b;
+
+            // soustraction 
+            int resultSoustraction = a - b;
+
+            // multiplication 
+            int resultmultiplication = a * b;
+
+            // division 
+            int resultDivision = a / b;
+
+            // modulo : reste de la division entière
+            int resultModulo = a % b;
+
+
+            // raccourci d'écriture
+            int value = 5;
+
+            // increment
+            value++; // ici la valeur est lu avant d'étre incrémenter
+
+            ++value;// ici la valeur est incrémenter avant d'étre lu 
+
+
+            // decrement
+            value--;// ici la valeur est lu avant d'étre décrémenter
+
+            --value;// ici la valeur est decrémenter avant d'étre lu 
+
+            // raccourcis d'écriture 
+            value = value + 5;
+
+            value += 5;
+
+            value -= 5;
+
+            value *= 5;
+
+            value /= 5;
+
+            value %= 5;
+
+
+
+            // opérateurs comparaisons
+            // <  : plus petit que 
+            // <= : plus petit ou égale que
+
+            // >  : plus grand que 
+            // >= : plus grand ou égale que
+
+            // = : affectation
+            // == : comparaisons
+            // != : différence
+
+            // is : tester l'appartenance à un type
+
+            int nb1 = 5;
+            int nb2 = 7;
+
+
+            bool result1 = nb1 < nb2; // true
+            bool result2 = nb1 <= nb2; // true
+
+            bool result3 = nb1 > nb2; // false
+            bool result4 = nb1 >= nb2; // false
+
+            bool result5 = nb1 == nb2; // false
+            bool result6 = nb1 != nb2; // true
+
+            bool isCorrect = true;
+
+            bool inversion = !isCorrect;
+
+
+            // opérateurs Logiques
+            // && : ET
+            // || : Ou
+            // ^ : XOR ( ou exclusif )
+            // ! : negation
+
+            bool isTrue = true;
+            bool isFalse = false;
+
+            // && demande que toutes les valeurs renvoient vrai
+            bool resultLogic1 = isTrue && isTrue; // vrai
+            bool resultLogic2 = isTrue && isFalse; // false
+
+            // || demande un seule réponse vrai
+            bool resultLogic3 = isTrue || isFalse; // vrai
+            bool resultLogic4 = isTrue || isTrue; // vrai
+            bool resultLogic5 = isFalse || isFalse; // false
+
+            // ^ demande un seule réponse vrai
+            bool resultLogic6 = isTrue ^ isFalse; // vrai
+            bool resultLogic7 = isTrue ^ isTrue; // false
+            bool resultLogic8 = isFalse ^ isFalse; // false
+
+        }
+    }
+}
