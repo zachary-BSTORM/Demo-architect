@@ -36,6 +36,27 @@ namespace Demo_architect
              */
 
 
+            //int qty = 0;
+
+            //Console.WriteLine("Combien de valeurs de la suite de fobonnacci voulez-vous ?");
+            //while (!int.TryParse(Console.ReadLine() , out  qty));
+
+            ////  : 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
+
+            //int a = 0;
+            //int b = 1;
+
+            //for (int i = 1; i <= qty; i++)
+            //{
+            //    Console.WriteLine($"La {i} valeur de fibonnacci est : {a}");
+
+            //    int next = a + b;
+
+            //    a = b;
+            //    b = next;
+
+            //}
+
 
 
             // un nombre premier est divisible uniquement par : lui-même et 1
@@ -65,10 +86,65 @@ namespace Demo_architect
                 FIN
              */
 
+            int x;
+
+            Console.WriteLine("Combien de nombres premiers afficher ? ");
+            while (!int.TryParse(Console.ReadLine() , out x)) ;
+
+            int find = 0;
+            int nombre = 2;
 
 
-            // afficher les tables de multiplication de 1 à 10;
-        }
+            while (find < x)
+            {
+                bool IsPrime = true;
+
+                for (int i = 2; i < nombre; i++)
+                {
+                    if(nombre % i == 0)
+                    {
+                        IsPrime = false;
+                    }
+                }
+
+                if (IsPrime)
+                {
+                    Console.WriteLine($"nombre premier : {nombre}");
+                    find++;
+                }
+                nombre++;
+            }
+
+          
+
+
+                // afficher les tables de multiplication de 1 à 10;
+
+                //int defaultValue = 10;
+
+                //Console.WriteLine("Entrez le nombre de table souhaiter !");
+                //string response = Console.ReadLine();
+
+                //if(response.All(char.IsDigit))
+                //{
+                //    defaultValue = int.Parse(response);
+                //}
+
+
+                //for (int table = 1; table <= defaultValue; table++) // 1 -> 10
+                //{
+                //    Console.WriteLine($"---- La table de {table} -------");
+
+                //    for (int multi = 1; multi < 11; multi++) // 1 -> 10
+                //    {
+                //        Console.WriteLine($" {multi} * {table} = {table * multi}");
+                //    }
+
+                //    Console.WriteLine("------------------------------------");
+                //}
+
+
+            }
     }
 }
 
