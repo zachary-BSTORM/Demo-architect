@@ -10,43 +10,52 @@ namespace Demo_architect
         // Program.cs : point d'entré de l'application
         static void Main(string[] args)
         {
-            int mystery = Random.Shared.Next(101);
 
-            Console.WriteLine("Bienvenue au jeu du plus ou moins ! ");
-            Console.WriteLine("Entrez un nombre entre 1 et 100 !");
+            int nb1 = 0;
+            string op = "";
+            int nb2 = 0;
 
-            int inputUser = int.Parse(Console.ReadLine());
 
-            if (inputUser < mystery)
+            Console.Write("Entrez la première valeur : ");
+            int.TryParse(Console.ReadLine(), out nb1);
+
+            Console.WriteLine("Entrez un opérateur : + - * / % ");
+            op = Console.ReadLine();
+
+
+            Console.Write("Entrez la deuxième valeur : ");
+            int.TryParse(Console.ReadLine(), out nb2);
+
+
+            switch (op)
             {
-                Console.WriteLine("La valeur plus grande");
-            }
-            else 
-                if (inputUser > mystery)
-            {
-                    Console.WriteLine("La valeur plus petit");
-
-            }
-            else
-            {
-                    Console.WriteLine($"Bravo vous avez trouvez le nombre mystère {mystery}");
-            }
-
-            // -------------------------------------------------------------------
-
-            switch(inputUser)
-            {
-                case  int n when n < mystery:
-                    Console.WriteLine("La valeur plus grande");
+                case "+":
+                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 + nb2}");
                     break;
-                case int n when n > mystery:
-                    Console.WriteLine("La valeur plus petit");
+
+                case "-":
+                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 - nb2}");
                     break;
-                case int n when n == mystery:
-                    Console.WriteLine($"Bravo vous avez trouvez le nombre mystère {mystery}");
+
+                case "*":
+                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 * nb2}");
+                    break;
+
+                case "%":
+                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 % nb2}");
+                    break;
+
+                case "/":
+                    if ( nb2 != 0)
+                    {
+                        Console.WriteLine($"Le resultat de {nb1} {op} {nb2} = {nb1 / nb2}");
+                    }
+                    else
+                    {
+                        Console.WriteLine("La division par zero n'est pas possible ");
+                    }
                     break;
             }
-
 
         }
     }
