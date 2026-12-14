@@ -91,6 +91,53 @@ namespace Demo_architect.demonstration
             }
 
             // -----------------------------------------
+            // switch avec motif et when
+
+            // case type nom when condition :
+            // - "int n" vérifie le type et donne un nom à la valeur
+            // - "when" ajoute une condition sur cette valeur
+            // les case sont testés DANS L'ORDRE : le premier qui correspond gagne
+            // chaque case se termine par break ( pas de passage au case suivant en C# )
+
+            int mystere = 42;
+            int proposition = 30;
+
+            switch (proposition)
+            {
+                case int n when n < mystere:
+                    Console.WriteLine("C'est plus !");
+                    break;
+
+                case int n when n > mystere:
+                    Console.WriteLine("C'est moins !");
+                    break;
+
+                default:
+                    Console.WriteLine("Trouvé !");
+                    break;
+            }
+
+            // -----------------------------------------
+            // switch expression ( C# 8 ) : renvoie directement une valeur
+            // => remplace case ... : et break
+            // _ correspond à toutes les autres valeurs ( équivalent de default )
+
+            string indice = proposition switch
+            {
+                _ when proposition < mystere => "C'est plus !",
+                _ when proposition > mystere => "C'est moins !",
+                _ => "Trouvé !"
+            };
+
+            // avec des constantes, pas besoin de when
+            string typeJour = dayOfWeek switch
+            {
+                6 or 7 => "Week-end",
+                >= 1 and <= 5 => "Semaine",
+                _ => "Jour invalide"
+            };
+
+            // -----------------------------------------
 
             // ternaire
 

@@ -11,55 +11,41 @@ namespace Demo_architect
         static void Main(string[] args)
         {
 
-            int nb1 = 0;
-            string op = "";
-            int nb2 = 0;
+            // fibonnacci : Le suivant = le total des deux derniers
+            /*
+             ALGORITHME Fibonacci
+
+                VARIABLES
+                    x            : entier
+                    a, b, suivant   : entier long
+
+                DÉBUT
+                    LIRE x
+
+                    a ← 0
+                    b ← 1
+
+                    POUR i DE 1 À x FAIRE
+    
+                        ÉCRIRE a
+                        suivant ← a + b         // nouveau terme = somme des deux précédents
+                        a ← b                   // on décale : a prend la place de b
+                        b ← suivant             // b prend la place du nouveau terme
+                    FIN POUR
+                FIN
+             */
 
 
-            Console.Write("Entrez la première valeur : ");
-            int.TryParse(Console.ReadLine(), out nb1);
-
-            Console.WriteLine("Entrez un opérateur : + - * / % ");
-            op = Console.ReadLine();
 
 
-            Console.Write("Entrez la deuxième valeur : ");
-            int.TryParse(Console.ReadLine(), out nb2);
+            // un nombre premier est divisible uniquement par : lui-même et 1
 
 
-            switch (op)
-            {
-                case "+":
-                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 + nb2}");
-                    break;
-
-                case "-":
-                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 - nb2}");
-                    break;
-
-                case "*":
-                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 * nb2}");
-                    break;
-
-                case "%":
-                    Console.WriteLine($"Le resulte de {nb1} {op} {nb2} = {nb1 % nb2}");
-                    break;
-
-                case "/":
-                    if ( nb2 != 0)
-                    {
-                        Console.WriteLine($"Le resultat de {nb1} {op} {nb2} = {nb1 / nb2}");
-                    }
-                    else
-                    {
-                        Console.WriteLine("La division par zero n'est pas possible ");
-                    }
-                    break;
-            }
-
+            // afficher les tables de multiplication de 1 à 10;
         }
     }
 }
+
 
 
 

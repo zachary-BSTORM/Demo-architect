@@ -28,6 +28,21 @@ namespace Demo_architect.demonstration
             // modulo : reste de la division entière
             int resultModulo = a % b;
 
+            // 17 % 5 = 2  car 17 = 3 * 5 + 2
+            int resteDivision = 17 % 5;
+
+            // Utilisations courantes du modulo :
+            // - nombre pair         : n % 2 == 0
+            // - divisible par x     : n % x == 0   ( ex : année bissextile )
+            // - dernier chiffre     : n % 10       ( 1234 % 10 = 4 )
+            // - chiffre de contrôle : n % 97       ( numéro de compte bancaire belge )
+            bool estPair = 10 % 2 == 0; // true
+
+            // Attention : un nombre de 10 chiffres dépasse int.MaxValue ( 2 147 483 647 )
+            // il faut alors utiliser un long
+            long grandNombre = 5390075470;
+            long resteGrandNombre = grandNombre % 97;
+
 
             // --------------------------------------------------------------
             // raccourci d'écriture
