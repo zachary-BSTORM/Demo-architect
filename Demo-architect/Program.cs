@@ -11,12 +11,11 @@ namespace Demo_architect
         static void Main(string[] args)
         {
 
-            int mystery = Random.Shared.Next(101);
-            Console.WriteLine(mystery);
-
 
         }
     }
 }
+
+
 
 
