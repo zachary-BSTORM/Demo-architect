@@ -29,6 +29,7 @@ namespace Demo_architect.demonstration
             int resultModulo = a % b;
 
 
+            // --------------------------------------------------------------
             // raccourci d'écriture
             int value = 5;
 
@@ -43,6 +44,7 @@ namespace Demo_architect.demonstration
 
             --value;// ici la valeur est decrémenter avant d'étre lu 
 
+            // --------------------------------------------------------------
             // raccourcis d'écriture 
             value = value + 5;
 
@@ -57,6 +59,7 @@ namespace Demo_architect.demonstration
             value %= 5;
 
 
+            // --------------------------------------------------------------
 
             // opérateurs comparaisons
             // <  : plus petit que 
@@ -68,8 +71,6 @@ namespace Demo_architect.demonstration
             // = : affectation
             // == : comparaisons
             // != : différence
-
-            // is : tester l'appartenance à un type
 
             int nb1 = 5;
             int nb2 = 7;
@@ -88,6 +89,7 @@ namespace Demo_architect.demonstration
 
             bool inversion = !isCorrect;
 
+            // --------------------------------------------------------------
 
             // opérateurs Logiques
             // && : ET
@@ -112,6 +114,103 @@ namespace Demo_architect.demonstration
             bool resultLogic7 = isTrue ^ isTrue; // false
             bool resultLogic8 = isFalse ^ isFalse; // false
 
+            // --------------------------------------------------------------
+            // coallesce : permet de tester la nullité et de prévoir une valeur dans ce cas
+            string username = null;
+
+            string email = "mail@mail.com";
+
+            // ici on prévoit plusieurs valeur par défaut
+            string nameOfUser = username ?? email ?? "inconnu";
+
+            // ici on teste la nullité
+            nameOfUser ??= username;
+
+
+            // --------------------------------------------------------------
+
+            // Boxing - unboxing
+
+            int v1 = 5;
+
+
+            // Boxing : ( conversion implicite ) 
+            object o1 = v1;
+
+
+            // unboxing : ( explicite ) 
+            int v2 = (int)o1;
+
+
+            // --------------------------------------------------------------
+
+            // Type et GetType
+
+            // récupérer le type d'une instance ou de tester le type
+
+            object o2 = 54;
+
+            Type typeO2 = o2.GetType();
+
+            Console.WriteLine(typeO2);
+
+            if (o2.GetType() == typeof(int))
+            {
+
+                int o2Integer = (int)o2;
+
+                Console.WriteLine("Traitement de la valeur en entier");
+            }
+            else
+            if (o2.GetType() == typeof(double))
+            {
+                Console.WriteLine("Traitement de la valeur en double");
+            }
+
+
+            // ------------------------------------------------------
+            // tester le type 
+
+            object inconnu = 5;
+
+            switch (inconnu)
+            {
+                case int n when n > 10:
+                    Console.WriteLine("LA valeur est un entier et supérieur à 10");
+                    break;
+
+                case int n:
+                    Console.WriteLine("LA valeur est un entier et supérieur à 10");
+                    break;
+            }
+
+
+            // ------------------------------------------------------
+            // as : permet de faire une conversion vers un type
+            object number = 123;
+
+            // Conversion avec le mot clé : as
+            string numberStr = number as string;
+
+            // ------------------------------------------------
+
+            // checked et unchecked
+            // erreur lors du dépassement des limites 
+
+
+            // 2147483647 ( max )
+            int max = int.MaxValue;
+
+            //-2147483648 ( min ) : dépassement sans erreur lors de l'execution
+            //max += 1;
+
+            // renvoie une erreur si on effectue un dépassement des limites
+            int maxPlusUnChecked = checked(max + 1);
+
+            // comportement par défaut
+            //int maxPlusUnUnchecked = unchecked(max + 1);
+
+            Console.WriteLine(maxPlusUnChecked);
         }
     }
 }
