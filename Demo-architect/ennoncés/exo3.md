@@ -2,6 +2,8 @@
 
 - Jeu du nombre mystère : ( sans boucle ) 
 
+- int mystery = Random.Shared.Next(101);
+
 - Génération d'un nombre mystère : Random.Shared.Next(101); valeur non-comprise
 - Demander à l'utilisateur d'entrez un nombre
 - si le nombre est plus petit ou plus grand afficher l'info
