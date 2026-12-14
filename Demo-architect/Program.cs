@@ -39,6 +39,32 @@ namespace Demo_architect
 
 
             // un nombre premier est divisible uniquement par : lui-même et 1
+            /*
+             ALGORITHME NombrePremierSimple
+
+                VARIABLES
+                    nombre, i, compteur : entier
+
+                DÉBUT
+                    ÉCRIRE "Entrez un nombre :"
+                    LIRE nombre
+
+                    compteur ← 0
+
+                    POUR i DE 1 À nombre FAIRE
+                        SI nombre MOD i = 0 ALORS          // i divise nombre
+                            compteur ← compteur + 1
+                        FIN SI
+                    FIN POUR
+
+                    SI compteur = 2 ALORS                  // exactement 2 diviseurs : 1 et lui-même
+                        ÉCRIRE nombre, " est premier"
+                    SINON
+                        ÉCRIRE nombre, " n'est pas premier"
+                    FIN SI
+                FIN
+             */
+
 
 
             // afficher les tables de multiplication de 1 à 10;
