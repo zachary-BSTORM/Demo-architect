@@ -123,12 +123,6 @@ namespace Demo_architect.exercices
             }
 
             // -----------------------------------------------------------
-            // version complète avec saisie et validation
-            // on vérifie AVANT le Parse : sinon une saisie invalide fait planter l'application
-            //   - compte is null          : ReadLine peut renvoyer null
-            //   - compte.Length != 12     : sinon Substring(10, 2) lève une exception
-            //   - All(char.IsAsciiDigit)  : uniquement des chiffres ( LINQ )
-            // l'ordre compte : grâce au || ( court-circuit ), Length n'est pas lu si compte est null
 
             Console.WriteLine("Entrez le BBAN (12 chiffres, sans espaces ni tirets).");
             string? compte = Console.ReadLine();
