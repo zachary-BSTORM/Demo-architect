@@ -46,7 +46,39 @@ namespace Demo_architect.demonstration
 
             // Inverser la liste
             messages.Reverse();
+
         }
+        
+        public void ExempleList()
+        {
+            List<int> moyenne = new List<int>();
+            bool again = true;
+            int newScore = 0;
+
+            while (again)
+            {
+
+                Console.WriteLine("Entrez un score ");
+                while (!int.TryParse(Console.ReadLine(), out newScore)) ;
+
+                moyenne.Add(newScore);
+
+
+                Console.WriteLine("Voulez vous ajouter une autre note ? y - n");
+                string response = Console.ReadLine();
+
+                again = response == "n" ? false : true;
+            }
+
+            double moyenneTotale = 0;
+            foreach (int item in moyenne)
+            {
+                moyenneTotale += item;
+            }
+
+            Console.WriteLine($"La note moyenne est = {moyenneTotale / moyenne.Count}");
+        }
+        
         public void DemoDictionnary() { }
         public void DemoQueue() { }
         public void DemoStack() { }
