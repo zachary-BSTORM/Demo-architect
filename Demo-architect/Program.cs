@@ -14,14 +14,10 @@ namespace Demo_architect
         static void Main(string[] args)
         {
 
+            
 
 
+            
         }
     }
-
 }
-
-
-
-
-

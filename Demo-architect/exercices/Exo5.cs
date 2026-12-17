@@ -102,7 +102,6 @@ namespace Demo_architect.exercices
                         else
                         {
                             Console.WriteLine("Aucun élément de correspond");
-                            Console.ReadLine();
                         }
 
                         break;
@@ -113,16 +112,15 @@ namespace Demo_architect.exercices
                         {
                             Console.WriteLine(item);
                         }
-                        Console.ReadLine();
                         break;
 
                     case "4":
                         stopApp = true;
 
                         Console.WriteLine("Merci au revoir");
-                        Console.ReadLine();
                         break;
                 }
+                Console.ReadLine();
             }
         }
     }
