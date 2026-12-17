@@ -16,6 +16,8 @@ namespace Demo_architect.demonstration
                 
             }
 
+
+
             string message = "hello CSharp";
 
 
@@ -30,6 +32,7 @@ namespace Demo_architect.demonstration
                 Console.WriteLine(message[i]);
             }
 
+
             // ---------------------------------------------
 
             // While : teste avant d'executer le code
@@ -39,6 +42,7 @@ namespace Demo_architect.demonstration
             }
             int life = 10;
             bool again = false;
+
 
             // toute condition renvoyant un booléen peut être utilisé
             while (life > 0 || again)
@@ -58,6 +62,7 @@ namespace Demo_architect.demonstration
                 }
             }
 
+
             // do ... while : permet d'excuter le code avant de tester 
             do
             {
@@ -65,8 +70,10 @@ namespace Demo_architect.demonstration
             }
             while (isCorrect);
 
-            int age = 0;
 
+
+
+            int age = 0;
 
             do
             {
@@ -77,8 +84,9 @@ namespace Demo_architect.demonstration
 
 
 
-            int value = 0;
 
+
+            int value = 0;
 
             bool isCorrectt = false;
 
