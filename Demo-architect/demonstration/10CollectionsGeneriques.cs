@@ -6,7 +6,8 @@ namespace Demo_architect.demonstration
 {
     internal class _10CollectionsGeneriques
     {
-        public void DemoList() {
+        public void DemoList()
+        {
             // List < Type > nom = new()
             // taille variable
 
@@ -48,7 +49,7 @@ namespace Demo_architect.demonstration
             messages.Reverse();
 
         }
-        
+
         public void ExempleList()
         {
             List<int> moyenne = new List<int>();
@@ -78,8 +79,65 @@ namespace Demo_architect.demonstration
 
             Console.WriteLine($"La note moyenne est = {moyenneTotale / moyenne.Count}");
         }
-        
-        public void DemoDictionnary() { }
+
+        public void DemoDictionnary()
+        {
+            // Dictionnaires : Key Value
+
+            Dictionary<string, int> myDict = new();
+
+            // Ajout
+            myDict.Add("First", 150);
+
+            // Accès au dictionnaire
+            Console.WriteLine(myDict["First"]);
+
+            // Modification
+            myDict["First"] = 400;
+            myDict["First"] += 400;
+
+            // Supprimer un élément
+            myDict.Remove("First");
+
+
+            // Si on essaie d'accéder à une clé qui n'existe pas un déclenche une :  KeyNotFoundException
+            //Console.WriteLine(myDict["pas Présent"]);
+
+
+            // Récupération de valeur ou valeur par défaut
+            Console.WriteLine(myDict.GetValueOrDefault("Pas Présent", -1));
+
+            // Vérifier la présence d'une valeur
+            if (myDict.TryGetValue("Pas Présent", out int value))
+            {
+                Console.WriteLine(value);
+            }
+
+            // Parcourir les Dictionnaires
+
+            Dictionary<string, int> notes = new();
+
+            // Clé et valeur
+            foreach (KeyValuePair<string, int> item in notes)
+            {
+                Console.WriteLine(item.Key);
+                Console.WriteLine(item.Value);
+            }
+
+            // Clés
+            foreach (string key in notes.Keys)
+            {
+                Console.WriteLine(key);
+            }
+
+            // Valeurs
+            foreach (int v in notes.Values)
+            {
+                Console.WriteLine(v);
+            }
+        }
+
+
         public void DemoQueue() { }
         public void DemoStack() { }
     }

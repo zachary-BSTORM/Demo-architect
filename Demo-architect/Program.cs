@@ -13,9 +13,7 @@ namespace Demo_architect
         // Program.cs : point d'entré de l'application
         static void Main(string[] args)
         {
-
-            
-
+           
         }
     }
 
